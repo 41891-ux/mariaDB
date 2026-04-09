@@ -1,0 +1,40 @@
+main{
+  width: 100%;
+  height: 100vh;
+  background: #0400f5;
+}
+p{
+  margin: 0;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  width: 90%;
+  float: left;
+  margin-left: 5%;
+  margin-top: 7vh;
+}
+section{
+  width: 90%;
+  height: 60vh;
+  background: #fff;
+  margin-left: 5%;
+  border-radius: 20px;
+}
+img{
+  width: 20%;
+  margin-left: 38%;
+  margin-top: 5vh;
+}
+a{
+  color: #fff;
+  justify-content: center;
+  display: flex;
+
+}
+div{
+  justify-content: center;
+  display: flex;
+}
+#icone{
+  width: 7%; 
+  height: auto;
+  color: blue;
+}
